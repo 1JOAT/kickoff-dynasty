@@ -13,7 +13,7 @@ func main() {
 		return c.SendString("Hello, World!")
 	})
 
-	log.Printf("Starting server on port 8080...")
+	log.Printf("Starting Kickof server on port 8080...")
 
 	log.Fatal(app.Listen(":8080"))
 }
